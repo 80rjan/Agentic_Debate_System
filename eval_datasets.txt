@@ -1,0 +1,14 @@
+Math:
+- GSM8K (school math problems) https://huggingface.co/datasets/openai/gsm8k/viewer
+- MATH (high school olympiad math problems) https://github.com/hendrycks/math
+
+Commonsense:
+- CommonsenseQA (commonsense question answering) https://huggingface.co/datasets/tau/commonsense_qa/viewer
+- SocialIQA (social commonsense reasoning) https://arxiv.org/abs/1904.09728, https://www.kaggle.com/datasets/thedevastator/social-i-qa-a-dataset-for-social-inquiry-questio/data
+
+Logical Reasoning:
+- BBH (Big Bench Hard) https://github.com/suzgunmirac/BIG-Bench-Hard
+- Grid Puzzle (logical grid puzzles) https://github.com/Mihir3009/GridPuzzle
+
+Broad Reasoning:
+- ARC (AI2 Reasoning Challenge) https://huggingface.co/datasets/allenai/ai2_arc
